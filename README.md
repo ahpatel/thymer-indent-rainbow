@@ -22,6 +22,16 @@ Each indentation level gets a unique color, making it much easier to track hiera
 
 ## Installation
 
+**From a URL (recommended):**
+
+1. Open **Plugins → Add plugin → Install from URL**
+2. Paste `https://github.com/ahpatel/thymer-indent-rainbow`
+3. Choose **Load Plugin**, then **Install**
+
+Installing this way enables **Plugins → Check for updates**.
+
+**Manually:**
+
 1. Copy the `thymer-indent-rainbow` folder to your Thymer plugins directory
 2. Reload Thymer
 3. The plugin activates automatically with the Rainbow theme
@@ -30,7 +40,10 @@ Each indentation level gets a unique color, making it much easier to track hiera
 
 ### Command Palette
 
-Open the Command Palette and search for **"Plugins: Indent Rainbow"** to open the settings panel.
+Open the Command Palette and search for:
+
+- **"Plugins: Indent Rainbow"** to open the settings panel
+- **"Plugins: Toggle Indent Rainbow"** to switch it on or off instantly
 
 ### Status Bar
 
@@ -44,6 +57,7 @@ From the settings panel you can:
 - Choose a color palette (with live color swatch previews)
 - Adjust line width with a slider
 - Adjust opacity with a slider
+- Reset everything to defaults
 
 All changes apply live to the editor as you make them.
 
@@ -57,6 +71,10 @@ All changes apply live to the editor as you make them.
 | **Sunset** | Warm reds, oranges, and pinks |
 | **Forest** | Natural greens |
 | **Monochrome** | Subtle grayscale |
+
+## How it works
+
+Thymer tags each indent guide with a `data-indent-level` attribute and a theme variable for the guide color. The plugin generates one CSS rule per nesting level, so colors are applied by the browser's style engine — no DOM observers, no per-row JavaScript, and no work while you type or scroll.
 
 ## Requirements
 

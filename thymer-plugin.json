@@ -1,0 +1,14 @@
+{
+    "id": "ahpatel.thymer-indent-rainbow",
+    "name": "Thymer Indent Rainbow",
+    "author": "Anish Patel",
+    "version": "2.1.0",
+    "type": "global",
+    "description": "Rainbow-colored vertical indent guides for Thymer's editor",
+    "homepage": "https://github.com/ahpatel/thymer-indent-rainbow",
+    "screenshot": "screenshots/after.png",
+    "files": {
+        "config": "plugin.json",
+        "js": "plugin.js"
+    }
+}
